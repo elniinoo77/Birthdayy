@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="goldCanvas"></canvas>
+
+    <div id="introScreen" class="intro-overlay">
+        
+        <div class="countdown-wrapper">
+            <p>Counting down...</p>
+            <div id="countdown" class="timer-display">Loading...</div>
+        </div>
+
+        <div class="cake-container" onclick="blowCandle()">
+            <div class="cake-body">
+                
+                <div class="flame" id="flame"></div>
+                
+                <div class="candle"></div>
+                
+                <div class="tier tier-small">
+                    <div class="gold-rim"></div>
+                </div>
+                
+                <div class="tier tier-medium">
+                    <div class="gold-rim"></div>
+                </div>
+                
+                <div class="tier tier-large">
+                    <div class="gold-rim"></div>
+                </div>
+                
+                <div class="plate"></div>
+
+            </div>
+            
+            <p class="click-hint">Tap the candle to make a wish</p>
+        </div>
+    </div>
+
+    <main id="mainContent" class="hidden-content">
+        
+        <div class="music-control">
+            <button onclick="toggleMusic()"><i id="musicIcon" class="fas fa-music"></i></button>
+        </div>
+        <audio id="bgMusic" loop src="song.mp3"></audio>
+
+        <header class="hero">
+            <h1 class="title">Happy Birthday</h1>
+            <div class="gold-line"></div>
+            <p class="subtitle">To the most beautiful soul.</p>
+        </header>
+
+        <section class="content-section">
+            <div class="letter-card">
+                <p>
+                    Happy Birthday Babyy.
+                    <br><br>
+                    Aku bersyukur banget masih bisa ngucapin ulang tahun ke kamu hehe, 
+                    maaf aku gabisa disebelah kamu (LAGI) buat nygerayain ulang tahun kamu padahal aku kira tahun ini bisa ngerayain bareng kamu huhu, 
+                    but its okay, aku harap di ulang tahun kita seterusnya, kita bareng terus ya babyy.
+                    <br><br>
+                    You are now 21 years old and I think this is a serious age babe. 
+                    Aku berharap diumur yang baru ini kamu bisa lebih dewasa, tegar dan kuat lagi menghadapi pergumulan kamu sayang. 
+                    Aku juga berharap diumur yang sekarang ini, ga banyak hal yang ngecewain dan nyakitin kamu ya baby. 
+                    Aku juga berdoa semua keinginan kamu terkabul dan resolusi kamu terkabul ya sayangku.
+                    <br><br>
+                    Aku bangga banget sama kamu bisa ngelaluin banyak hal yang bikin kamu cape, sedih dan kecewa sayang, thank you for staying strong baby. 
+                    Banyak orang yang gabisa sekuat dan sehebat kamu sayangku, im so proud of u. 
+                    New age, new life ya sayang, buka lembaran baru yang lebih baik untuk tahun ini.
+                    <br><br>
+                    Last but not least, aku bener" bersyukur bisa selalu nemenin kamu dan bersyukur kamu selalu ada buat aku, 
+                    i will always be by your side and support everything u do babe. 
+                    You deserve all the love because the world needs u sayangku , im so lucky to have u baby. 
+                    Once again happy birthday sayangku, cintaku, manisku, duniaku. I love you to the moon and back baby.
+                    <br><br>
+                    <i>"You are my today and all of my tomorrows."</i>
+                </p>
+                <div class="signature">Forever Yours.</div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <h2 class="section-title">The Masterpieces</h2>
+            
+            <div class="grid-puzzle">
+                
+                <div class="tile big scroll-reveal">
+                    <img src="foto1.jpg" alt="Main">
+                    <div class="overlay"><span class="text">Forever</span></div>
+                </div>
+
+                <div class="tile tall scroll-reveal">
+                    <img src="foto2.jpg" alt="Tall">
+                    <div class="overlay"><span class="text">Stunning</span></div>
+                </div>
+
+                <div class="tile scroll-reveal">
+                    <img src="foto3.jpeg" alt="Small 1">
+                    <div class="overlay"><span class="text">Lovely</span></div>
+                </div>
+                <div class="tile scroll-reveal">
+                    <img src="foto4.jpg" alt="Small 2">
+                    <div class="overlay"><span class="text">Charming</span></div>
+                </div>
+
+                <div class="tile wide scroll-reveal">
+                    <img src="foto5.jpg" alt="Wide 1">
+                    <div class="overlay"><span class="text">Gorgeous</span></div>
+                </div>
+                <div class="tile wide scroll-reveal">
+                    <img src="foto6.jpg" alt="Wide 2"> <div class="overlay"><span class="text">Breathtaking</span></div>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Designed with Love</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
